@@ -15,7 +15,6 @@ const TARGETS = [
     name: 'Zero-VDOM JSX (/dom)',
     stack: '@pravosleva/reactive-engine/dom + Leaflet',
     url: 'https://pravosleva.ru/docs/_exp/reactive-engine/reactive-adsb-radar/',
-    color: '#10b981',
     enabled: true,
   },
   {
@@ -23,7 +22,6 @@ const TARGETS = [
     name: 'Vue 3.5+ (Composition)',
     stack: 'Vue 3.5 ref/computed/watchEffect (No RE)',
     url: 'https://pravosleva.ru/docs/_exp/reactive-engine/reactive-adsb-radar-vue/',
-    color: '#38bdf8',
     enabled: true,
   },
   {
@@ -31,7 +29,6 @@ const TARGETS = [
     name: 'Angular 20+ Zoneless',
     stack: 'Angular 20 native signals/effect (No RE)',
     url: 'https://pravosleva.ru/docs/_exp/reactive-engine/reactive-adsb-radar-angular/',
-    color: '#a371f7',
     enabled: true,
   },
   {
@@ -39,7 +36,6 @@ const TARGETS = [
     name: 'React 19 (Native State)',
     stack: 'React 19 + useState/useMemo (No RE)',
     url: 'https://pravosleva.ru/docs/_exp/reactive-engine/reactive-adsb-radar-react/',
-    color: '#f59e0b',
     enabled: true,
   },
   {
@@ -47,7 +43,13 @@ const TARGETS = [
     name: 'Preact + Signals',
     stack: 'Preact 10 + @preact/signals (No RE)',
     url: 'https://pravosleva.ru/docs/_exp/reactive-engine/reactive-adsb-radar-preact/',
-    color: '#ec4899',
+    enabled: true,
+  },
+  {
+    id: 'effector',
+    name: 'Effector + React 19',
+    stack: 'Effector 23 static graph + React 19 (No RE)',
+    url: 'https://pravosleva.ru/docs/_exp/reactive-engine/reactive-adsb-radar-effector/',
     enabled: true,
   },
 ]

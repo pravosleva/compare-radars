@@ -1,104 +1,122 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1222" viewBox="0 0 1080 1222">
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1384" viewBox="0 0 1080 1384">
   <rect width="100%" height="100%" rx="14" fill="#0d1117" stroke="#30363d" stroke-width="1.5" />
   <text x="32" y="42" fill="#f0f6fc" font-family="'DejaVu Sans', sans-serif" font-size="19" font-weight="700">ADS-B Live Radar — Native UI Framework Benchmark (Playwright + CDP)</text>
   <text x="32" y="65" fill="#8b949e" font-family="'DejaVu Sans Mono', monospace" font-size="11.5">1,500 Aircraft + Leaflet Map across Zero-VDOM JSX, Preact, Vue 3.5, Angular 20+ &amp; React 19</text>
   <line x1="32" y1="84" x2="1048" y2="84" stroke="#21262d" stroke-width="1.5" />
-  <rect x="32" y="115" width="1016" height="344" rx="10" fill="#161b22" stroke="#30363d" stroke-width="1" />
+  <rect x="32" y="115" width="1016" height="398" rx="10" fill="#161b22" stroke="#30363d" stroke-width="1" />
   <text x="50" y="142" fill="#58a6ff" font-family="'DejaVu Sans Mono', monospace" font-size="12" font-weight="700">▶ 1. BOOT &amp; FIRST RENDER (1,500 AIRCRAFT ROWS + MAP INIT) — LESS IS BETTER</text>
   <text x="50" y="179" fill="#f0f6fc" font-family="'DejaVu Sans', sans-serif" font-size="13" font-weight="700">Zero-VDOM JSX (/dom)</text>
   <text x="50" y="196" fill="#8b949e" font-family="'DejaVu Sans Mono', monospace" font-size="10">@pravosleva/reactive-engine/dom + Leaflet</text>
   <rect x="290" y="167" width="550" height="22" rx="5" fill="#0d1117" stroke="#30363d" stroke-width="1" />
-  <rect x="290" y="167" width="381.1" height="22" rx="5" fill="#f97316" />
-  <text x="854" y="182" fill="#f0f6fc" font-family="'DejaVu Sans Mono', monospace" font-size="12.5" font-weight="700">1016.4 ms</text>
+  <rect x="290" y="167" width="322.2" height="22" rx="5" fill="#f97316" />
+  <text x="854" y="182" fill="#f0f6fc" font-family="'DejaVu Sans Mono', monospace" font-size="12.5" font-weight="700">1133.4 ms</text>
   <text x="1030" y="182" text-anchor="end" fill="#10b981" font-family="'DejaVu Sans Mono', monospace" font-size="11.5" font-weight="700">★ 1.00×</text>
   <text x="50" y="233" fill="#f0f6fc" font-family="'DejaVu Sans', sans-serif" font-size="13" font-weight="700">Vue 3.5+ (Composition)</text>
   <text x="50" y="250" fill="#8b949e" font-family="'DejaVu Sans Mono', monospace" font-size="10">Vue 3.5 ref/computed/watchEffect (No RE)</text>
   <rect x="290" y="221" width="550" height="22" rx="5" fill="#0d1117" stroke="#30363d" stroke-width="1" />
-  <rect x="290" y="221" width="412.2" height="22" rx="5" fill="#42b883" />
-  <text x="854" y="236" fill="#f0f6fc" font-family="'DejaVu Sans Mono', monospace" font-size="12.5" font-weight="700">1099.5 ms</text>
-  <text x="1030" y="236" text-anchor="end" fill="#252626" font-family="'DejaVu Sans Mono', monospace" font-size="11.5" font-weight="700">1.08×</text>
+  <rect x="290" y="221" width="323.7" height="22" rx="5" fill="#42b883" />
+  <text x="854" y="236" fill="#f0f6fc" font-family="'DejaVu Sans Mono', monospace" font-size="12.5" font-weight="700">1138.9 ms</text>
+  <text x="1030" y="236" text-anchor="end" fill="#252626" font-family="'DejaVu Sans Mono', monospace" font-size="11.5" font-weight="700">1.00×</text>
   <text x="50" y="287" fill="#f0f6fc" font-family="'DejaVu Sans', sans-serif" font-size="13" font-weight="700">Angular 20+ Zoneless</text>
   <text x="50" y="304" fill="#8b949e" font-family="'DejaVu Sans Mono', monospace" font-size="10">Angular 20 native signals/effect (No RE)</text>
   <rect x="290" y="275" width="550" height="22" rx="5" fill="#0d1117" stroke="#30363d" stroke-width="1" />
-  <rect x="290" y="275" width="447.2" height="22" rx="5" fill="#f43f5e" />
-  <text x="854" y="290" fill="#f0f6fc" font-family="'DejaVu Sans Mono', monospace" font-size="12.5" font-weight="700">1192.7 ms</text>
-  <text x="1030" y="290" text-anchor="end" fill="#252626" font-family="'DejaVu Sans Mono', monospace" font-size="11.5" font-weight="700">1.17×</text>
+  <rect x="290" y="275" width="441.0" height="22" rx="5" fill="#f43f5e" />
+  <text x="854" y="290" fill="#f0f6fc" font-family="'DejaVu Sans Mono', monospace" font-size="12.5" font-weight="700">1551.6 ms</text>
+  <text x="1030" y="290" text-anchor="end" fill="#252626" font-family="'DejaVu Sans Mono', monospace" font-size="11.5" font-weight="700">1.37×</text>
   <text x="50" y="341" fill="#f0f6fc" font-family="'DejaVu Sans', sans-serif" font-size="13" font-weight="700">React 19 (Native State)</text>
   <text x="50" y="358" fill="#8b949e" font-family="'DejaVu Sans Mono', monospace" font-size="10">React 19 + useState/useMemo (No RE)</text>
   <rect x="290" y="329" width="550" height="22" rx="5" fill="#0d1117" stroke="#30363d" stroke-width="1" />
-  <rect x="290" y="329" width="491.1" height="22" rx="5" fill="#61dafb" />
-  <text x="854" y="344" fill="#f0f6fc" font-family="'DejaVu Sans Mono', monospace" font-size="12.5" font-weight="700">1309.8 ms</text>
-  <text x="1030" y="344" text-anchor="end" fill="#252626" font-family="'DejaVu Sans Mono', monospace" font-size="11.5" font-weight="700">1.29×</text>
+  <rect x="290" y="329" width="376.5" height="22" rx="5" fill="#61dafb" />
+  <text x="854" y="344" fill="#f0f6fc" font-family="'DejaVu Sans Mono', monospace" font-size="12.5" font-weight="700">1324.7 ms</text>
+  <text x="1030" y="344" text-anchor="end" fill="#252626" font-family="'DejaVu Sans Mono', monospace" font-size="11.5" font-weight="700">1.17×</text>
   <text x="50" y="395" fill="#f0f6fc" font-family="'DejaVu Sans', sans-serif" font-size="13" font-weight="700">Preact + Signals</text>
   <text x="50" y="412" fill="#8b949e" font-family="'DejaVu Sans Mono', monospace" font-size="10">Preact 10 + @preact/signals (No RE)</text>
   <rect x="290" y="383" width="550" height="22" rx="5" fill="#0d1117" stroke="#30363d" stroke-width="1" />
-  <rect x="290" y="383" width="407.1" height="22" rx="5" fill="#a855f7" />
-  <text x="854" y="398" fill="#f0f6fc" font-family="'DejaVu Sans Mono', monospace" font-size="12.5" font-weight="700">1085.7 ms</text>
-  <text x="1030" y="398" text-anchor="end" fill="#252626" font-family="'DejaVu Sans Mono', monospace" font-size="11.5" font-weight="700">1.07×</text>
-  <rect x="32" y="475" width="1016" height="344" rx="10" fill="#161b22" stroke="#30363d" stroke-width="1" />
-  <text x="50" y="502" fill="#58a6ff" font-family="'DejaVu Sans Mono', monospace" font-size="12" font-weight="700">▶ 2. UI INTERACTION STRESS (30 SEARCH FILTER + ROW SELECT CYCLES) — LESS IS BETTER</text>
-  <text x="50" y="539" fill="#f0f6fc" font-family="'DejaVu Sans', sans-serif" font-size="13" font-weight="700">Zero-VDOM JSX (/dom)</text>
-  <text x="50" y="556" fill="#8b949e" font-family="'DejaVu Sans Mono', monospace" font-size="10">@pravosleva/reactive-engine/dom + Leaflet</text>
-  <rect x="290" y="527" width="550" height="22" rx="5" fill="#0d1117" stroke="#30363d" stroke-width="1" />
-  <rect x="290" y="527" width="481.0" height="22" rx="5" fill="#f97316" />
-  <text x="854" y="542" fill="#f0f6fc" font-family="'DejaVu Sans Mono', monospace" font-size="12.5" font-weight="700">14212.4 ms</text>
-  <text x="1030" y="542" text-anchor="end" fill="#252626" font-family="'DejaVu Sans Mono', monospace" font-size="11.5" font-weight="700">1.03×</text>
-  <text x="50" y="593" fill="#f0f6fc" font-family="'DejaVu Sans', sans-serif" font-size="13" font-weight="700">Vue 3.5+ (Composition)</text>
-  <text x="50" y="610" fill="#8b949e" font-family="'DejaVu Sans Mono', monospace" font-size="10">Vue 3.5 ref/computed/watchEffect (No RE)</text>
+  <rect x="290" y="383" width="352.5" height="22" rx="5" fill="#a855f7" />
+  <text x="854" y="398" fill="#f0f6fc" font-family="'DejaVu Sans Mono', monospace" font-size="12.5" font-weight="700">1240.3 ms</text>
+  <text x="1030" y="398" text-anchor="end" fill="#252626" font-family="'DejaVu Sans Mono', monospace" font-size="11.5" font-weight="700">1.09×</text>
+  <text x="50" y="449" fill="#f0f6fc" font-family="'DejaVu Sans', sans-serif" font-size="13" font-weight="700">Effector + React 19</text>
+  <text x="50" y="466" fill="#8b949e" font-family="'DejaVu Sans Mono', monospace" font-size="10">Effector 23 static graph + React 19 (No RE)</text>
+  <rect x="290" y="437" width="550" height="22" rx="5" fill="#0d1117" stroke="#30363d" stroke-width="1" />
+  <rect x="290" y="437" width="491.1" height="22" rx="5" fill="#fb7185" />
+  <text x="854" y="452" fill="#f0f6fc" font-family="'DejaVu Sans Mono', monospace" font-size="12.5" font-weight="700">1727.7 ms</text>
+  <text x="1030" y="452" text-anchor="end" fill="#252626" font-family="'DejaVu Sans Mono', monospace" font-size="11.5" font-weight="700">1.52×</text>
+  <rect x="32" y="529" width="1016" height="398" rx="10" fill="#161b22" stroke="#30363d" stroke-width="1" />
+  <text x="50" y="556" fill="#58a6ff" font-family="'DejaVu Sans Mono', monospace" font-size="12" font-weight="700">▶ 2. UI INTERACTION STRESS (30 SEARCH FILTER + ROW SELECT CYCLES) — LESS IS BETTER</text>
+  <text x="50" y="593" fill="#f0f6fc" font-family="'DejaVu Sans', sans-serif" font-size="13" font-weight="700">Zero-VDOM JSX (/dom)</text>
+  <text x="50" y="610" fill="#8b949e" font-family="'DejaVu Sans Mono', monospace" font-size="10">@pravosleva/reactive-engine/dom + Leaflet</text>
   <rect x="290" y="581" width="550" height="22" rx="5" fill="#0d1117" stroke="#30363d" stroke-width="1" />
-  <rect x="290" y="581" width="468.1" height="22" rx="5" fill="#42b883" />
-  <text x="854" y="596" fill="#f0f6fc" font-family="'DejaVu Sans Mono', monospace" font-size="12.5" font-weight="700">13830.6 ms</text>
-  <text x="1030" y="596" text-anchor="end" fill="#10b981" font-family="'DejaVu Sans Mono', monospace" font-size="11.5" font-weight="700">★ 1.00×</text>
-  <text x="50" y="647" fill="#f0f6fc" font-family="'DejaVu Sans', sans-serif" font-size="13" font-weight="700">Angular 20+ Zoneless</text>
-  <text x="50" y="664" fill="#8b949e" font-family="'DejaVu Sans Mono', monospace" font-size="10">Angular 20 native signals/effect (No RE)</text>
+  <rect x="290" y="581" width="475.2" height="22" rx="5" fill="#f97316" />
+  <text x="854" y="596" fill="#f0f6fc" font-family="'DejaVu Sans Mono', monospace" font-size="12.5" font-weight="700">14230.5 ms</text>
+  <text x="1030" y="596" text-anchor="end" fill="#252626" font-family="'DejaVu Sans Mono', monospace" font-size="11.5" font-weight="700">1.09×</text>
+  <text x="50" y="647" fill="#f0f6fc" font-family="'DejaVu Sans', sans-serif" font-size="13" font-weight="700">Vue 3.5+ (Composition)</text>
+  <text x="50" y="664" fill="#8b949e" font-family="'DejaVu Sans Mono', monospace" font-size="10">Vue 3.5 ref/computed/watchEffect (No RE)</text>
   <rect x="290" y="635" width="550" height="22" rx="5" fill="#0d1117" stroke="#30363d" stroke-width="1" />
-  <rect x="290" y="635" width="491.1" height="22" rx="5" fill="#f43f5e" />
-  <text x="854" y="650" fill="#f0f6fc" font-family="'DejaVu Sans Mono', monospace" font-size="12.5" font-weight="700">14508.6 ms</text>
-  <text x="1030" y="650" text-anchor="end" fill="#252626" font-family="'DejaVu Sans Mono', monospace" font-size="11.5" font-weight="700">1.05×</text>
-  <text x="50" y="701" fill="#f0f6fc" font-family="'DejaVu Sans', sans-serif" font-size="13" font-weight="700">React 19 (Native State)</text>
-  <text x="50" y="718" fill="#8b949e" font-family="'DejaVu Sans Mono', monospace" font-size="10">React 19 + useState/useMemo (No RE)</text>
+  <rect x="290" y="635" width="437.4" height="22" rx="5" fill="#42b883" />
+  <text x="854" y="650" fill="#f0f6fc" font-family="'DejaVu Sans Mono', monospace" font-size="12.5" font-weight="700">13100.1 ms</text>
+  <text x="1030" y="650" text-anchor="end" fill="#10b981" font-family="'DejaVu Sans Mono', monospace" font-size="11.5" font-weight="700">★ 1.00×</text>
+  <text x="50" y="701" fill="#f0f6fc" font-family="'DejaVu Sans', sans-serif" font-size="13" font-weight="700">Angular 20+ Zoneless</text>
+  <text x="50" y="718" fill="#8b949e" font-family="'DejaVu Sans Mono', monospace" font-size="10">Angular 20 native signals/effect (No RE)</text>
   <rect x="290" y="689" width="550" height="22" rx="5" fill="#0d1117" stroke="#30363d" stroke-width="1" />
-  <rect x="290" y="689" width="478.2" height="22" rx="5" fill="#61dafb" />
-  <text x="854" y="704" fill="#f0f6fc" font-family="'DejaVu Sans Mono', monospace" font-size="12.5" font-weight="700">14128.4 ms</text>
-  <text x="1030" y="704" text-anchor="end" fill="#252626" font-family="'DejaVu Sans Mono', monospace" font-size="11.5" font-weight="700">1.02×</text>
-  <text x="50" y="755" fill="#f0f6fc" font-family="'DejaVu Sans', sans-serif" font-size="13" font-weight="700">Preact + Signals</text>
-  <text x="50" y="772" fill="#8b949e" font-family="'DejaVu Sans Mono', monospace" font-size="10">Preact 10 + @preact/signals (No RE)</text>
+  <rect x="290" y="689" width="491.1" height="22" rx="5" fill="#f43f5e" />
+  <text x="854" y="704" fill="#f0f6fc" font-family="'DejaVu Sans Mono', monospace" font-size="12.5" font-weight="700">14707.3 ms</text>
+  <text x="1030" y="704" text-anchor="end" fill="#252626" font-family="'DejaVu Sans Mono', monospace" font-size="11.5" font-weight="700">1.12×</text>
+  <text x="50" y="755" fill="#f0f6fc" font-family="'DejaVu Sans', sans-serif" font-size="13" font-weight="700">React 19 (Native State)</text>
+  <text x="50" y="772" fill="#8b949e" font-family="'DejaVu Sans Mono', monospace" font-size="10">React 19 + useState/useMemo (No RE)</text>
   <rect x="290" y="743" width="550" height="22" rx="5" fill="#0d1117" stroke="#30363d" stroke-width="1" />
-  <rect x="290" y="743" width="490.3" height="22" rx="5" fill="#a855f7" />
-  <text x="854" y="758" fill="#f0f6fc" font-family="'DejaVu Sans Mono', monospace" font-size="12.5" font-weight="700">14485.6 ms</text>
+  <rect x="290" y="743" width="458.4" height="22" rx="5" fill="#61dafb" />
+  <text x="854" y="758" fill="#f0f6fc" font-family="'DejaVu Sans Mono', monospace" font-size="12.5" font-weight="700">13730 ms</text>
   <text x="1030" y="758" text-anchor="end" fill="#252626" font-family="'DejaVu Sans Mono', monospace" font-size="11.5" font-weight="700">1.05×</text>
-  <rect x="32" y="835" width="1016" height="344" rx="10" fill="#161b22" stroke="#30363d" stroke-width="1" />
-  <text x="50" y="862" fill="#58a6ff" font-family="'DejaVu Sans Mono', monospace" font-size="12" font-weight="700">▶ 3. V8 JS HEAP FOOTPRINT AFTER MINOR/MAJOR GC — LESS IS BETTER</text>
-  <text x="50" y="899" fill="#f0f6fc" font-family="'DejaVu Sans', sans-serif" font-size="13" font-weight="700">Zero-VDOM JSX (/dom)</text>
-  <text x="50" y="916" fill="#8b949e" font-family="'DejaVu Sans Mono', monospace" font-size="10">@pravosleva/reactive-engine/dom + Leaflet</text>
-  <rect x="290" y="887" width="550" height="22" rx="5" fill="#0d1117" stroke="#30363d" stroke-width="1" />
-  <rect x="290" y="887" width="300.5" height="22" rx="5" fill="#f97316" />
-  <text x="854" y="902" fill="#f0f6fc" font-family="'DejaVu Sans Mono', monospace" font-size="12.5" font-weight="700">7.54 MB</text>
-  <text x="1030" y="902" text-anchor="end" fill="#10b981" font-family="'DejaVu Sans Mono', monospace" font-size="11.5" font-weight="700">★ 1.00×</text>
-  <text x="50" y="953" fill="#f0f6fc" font-family="'DejaVu Sans', sans-serif" font-size="13" font-weight="700">Vue 3.5+ (Composition)</text>
-  <text x="50" y="970" fill="#8b949e" font-family="'DejaVu Sans Mono', monospace" font-size="10">Vue 3.5 ref/computed/watchEffect (No RE)</text>
-  <rect x="290" y="941" width="550" height="22" rx="5" fill="#0d1117" stroke="#30363d" stroke-width="1" />
-  <rect x="290" y="941" width="323.7" height="22" rx="5" fill="#42b883" />
-  <text x="854" y="956" fill="#f0f6fc" font-family="'DejaVu Sans Mono', monospace" font-size="12.5" font-weight="700">8.12 MB</text>
-  <text x="1030" y="956" text-anchor="end" fill="#252626" font-family="'DejaVu Sans Mono', monospace" font-size="11.5" font-weight="700">1.08×</text>
-  <text x="50" y="1007" fill="#f0f6fc" font-family="'DejaVu Sans', sans-serif" font-size="13" font-weight="700">Angular 20+ Zoneless</text>
-  <text x="50" y="1024" fill="#8b949e" font-family="'DejaVu Sans Mono', monospace" font-size="10">Angular 20 native signals/effect (No RE)</text>
+  <text x="50" y="809" fill="#f0f6fc" font-family="'DejaVu Sans', sans-serif" font-size="13" font-weight="700">Preact + Signals</text>
+  <text x="50" y="826" fill="#8b949e" font-family="'DejaVu Sans Mono', monospace" font-size="10">Preact 10 + @preact/signals (No RE)</text>
+  <rect x="290" y="797" width="550" height="22" rx="5" fill="#0d1117" stroke="#30363d" stroke-width="1" />
+  <rect x="290" y="797" width="468.7" height="22" rx="5" fill="#a855f7" />
+  <text x="854" y="812" fill="#f0f6fc" font-family="'DejaVu Sans Mono', monospace" font-size="12.5" font-weight="700">14036.3 ms</text>
+  <text x="1030" y="812" text-anchor="end" fill="#252626" font-family="'DejaVu Sans Mono', monospace" font-size="11.5" font-weight="700">1.07×</text>
+  <text x="50" y="863" fill="#f0f6fc" font-family="'DejaVu Sans', sans-serif" font-size="13" font-weight="700">Effector + React 19</text>
+  <text x="50" y="880" fill="#8b949e" font-family="'DejaVu Sans Mono', monospace" font-size="10">Effector 23 static graph + React 19 (No RE)</text>
+  <rect x="290" y="851" width="550" height="22" rx="5" fill="#0d1117" stroke="#30363d" stroke-width="1" />
+  <rect x="290" y="851" width="463.4" height="22" rx="5" fill="#fb7185" />
+  <text x="854" y="866" fill="#f0f6fc" font-family="'DejaVu Sans Mono', monospace" font-size="12.5" font-weight="700">13879.9 ms</text>
+  <text x="1030" y="866" text-anchor="end" fill="#252626" font-family="'DejaVu Sans Mono', monospace" font-size="11.5" font-weight="700">1.06×</text>
+  <rect x="32" y="943" width="1016" height="398" rx="10" fill="#161b22" stroke="#30363d" stroke-width="1" />
+  <text x="50" y="970" fill="#58a6ff" font-family="'DejaVu Sans Mono', monospace" font-size="12" font-weight="700">▶ 3. V8 JS HEAP FOOTPRINT AFTER MINOR/MAJOR GC — LESS IS BETTER</text>
+  <text x="50" y="1007" fill="#f0f6fc" font-family="'DejaVu Sans', sans-serif" font-size="13" font-weight="700">Zero-VDOM JSX (/dom)</text>
+  <text x="50" y="1024" fill="#8b949e" font-family="'DejaVu Sans Mono', monospace" font-size="10">@pravosleva/reactive-engine/dom + Leaflet</text>
   <rect x="290" y="995" width="550" height="22" rx="5" fill="#0d1117" stroke="#30363d" stroke-width="1" />
-  <rect x="290" y="995" width="316.5" height="22" rx="5" fill="#f43f5e" />
-  <text x="854" y="1010" fill="#f0f6fc" font-family="'DejaVu Sans Mono', monospace" font-size="12.5" font-weight="700">7.94 MB</text>
-  <text x="1030" y="1010" text-anchor="end" fill="#252626" font-family="'DejaVu Sans Mono', monospace" font-size="11.5" font-weight="700">1.05×</text>
-  <text x="50" y="1061" fill="#f0f6fc" font-family="'DejaVu Sans', sans-serif" font-size="13" font-weight="700">React 19 (Native State)</text>
-  <text x="50" y="1078" fill="#8b949e" font-family="'DejaVu Sans Mono', monospace" font-size="10">React 19 + useState/useMemo (No RE)</text>
+  <rect x="290" y="995" width="294.8" height="22" rx="5" fill="#f97316" />
+  <text x="854" y="1010" fill="#f0f6fc" font-family="'DejaVu Sans Mono', monospace" font-size="12.5" font-weight="700">7.69 MB</text>
+  <text x="1030" y="1010" text-anchor="end" fill="#10b981" font-family="'DejaVu Sans Mono', monospace" font-size="11.5" font-weight="700">★ 1.00×</text>
+  <text x="50" y="1061" fill="#f0f6fc" font-family="'DejaVu Sans', sans-serif" font-size="13" font-weight="700">Vue 3.5+ (Composition)</text>
+  <text x="50" y="1078" fill="#8b949e" font-family="'DejaVu Sans Mono', monospace" font-size="10">Vue 3.5 ref/computed/watchEffect (No RE)</text>
   <rect x="290" y="1049" width="550" height="22" rx="5" fill="#0d1117" stroke="#30363d" stroke-width="1" />
-  <rect x="290" y="1049" width="491.1" height="22" rx="5" fill="#61dafb" />
-  <text x="854" y="1064" fill="#f0f6fc" font-family="'DejaVu Sans Mono', monospace" font-size="12.5" font-weight="700">12.32 MB</text>
-  <text x="1030" y="1064" text-anchor="end" fill="#252626" font-family="'DejaVu Sans Mono', monospace" font-size="11.5" font-weight="700">1.63×</text>
-  <text x="50" y="1115" fill="#f0f6fc" font-family="'DejaVu Sans', sans-serif" font-size="13" font-weight="700">Preact + Signals</text>
-  <text x="50" y="1132" fill="#8b949e" font-family="'DejaVu Sans Mono', monospace" font-size="10">Preact 10 + @preact/signals (No RE)</text>
+  <rect x="290" y="1049" width="310.5" height="22" rx="5" fill="#42b883" />
+  <text x="854" y="1064" fill="#f0f6fc" font-family="'DejaVu Sans Mono', monospace" font-size="12.5" font-weight="700">8.1 MB</text>
+  <text x="1030" y="1064" text-anchor="end" fill="#252626" font-family="'DejaVu Sans Mono', monospace" font-size="11.5" font-weight="700">1.05×</text>
+  <text x="50" y="1115" fill="#f0f6fc" font-family="'DejaVu Sans', sans-serif" font-size="13" font-weight="700">Angular 20+ Zoneless</text>
+  <text x="50" y="1132" fill="#8b949e" font-family="'DejaVu Sans Mono', monospace" font-size="10">Angular 20 native signals/effect (No RE)</text>
   <rect x="290" y="1103" width="550" height="22" rx="5" fill="#0d1117" stroke="#30363d" stroke-width="1" />
-  <rect x="290" y="1103" width="379.9" height="22" rx="5" fill="#a855f7" />
-  <text x="854" y="1118" fill="#f0f6fc" font-family="'DejaVu Sans Mono', monospace" font-size="12.5" font-weight="700">9.53 MB</text>
-  <text x="1030" y="1118" text-anchor="end" fill="#252626" font-family="'DejaVu Sans Mono', monospace" font-size="11.5" font-weight="700">1.26×</text>
-  <text x="32" y="1204" fill="#6e7681" font-family="'DejaVu Sans Mono', monospace" font-size="11">Generated: 2026-12-08T01:09:03.070Z | Intel(R) Core(TM) i7-8550U CPU @ 1.80GHz | Node.js v22.20.0</text>
+  <rect x="290" y="1103" width="305.1" height="22" rx="5" fill="#f43f5e" />
+  <text x="854" y="1118" fill="#f0f6fc" font-family="'DejaVu Sans Mono', monospace" font-size="12.5" font-weight="700">7.96 MB</text>
+  <text x="1030" y="1118" text-anchor="end" fill="#252626" font-family="'DejaVu Sans Mono', monospace" font-size="11.5" font-weight="700">1.04×</text>
+  <text x="50" y="1169" fill="#f0f6fc" font-family="'DejaVu Sans', sans-serif" font-size="13" font-weight="700">React 19 (Native State)</text>
+  <text x="50" y="1186" fill="#8b949e" font-family="'DejaVu Sans Mono', monospace" font-size="10">React 19 + useState/useMemo (No RE)</text>
+  <rect x="290" y="1157" width="550" height="22" rx="5" fill="#0d1117" stroke="#30363d" stroke-width="1" />
+  <rect x="290" y="1157" width="474.6" height="22" rx="5" fill="#61dafb" />
+  <text x="854" y="1172" fill="#f0f6fc" font-family="'DejaVu Sans Mono', monospace" font-size="12.5" font-weight="700">12.38 MB</text>
+  <text x="1030" y="1172" text-anchor="end" fill="#252626" font-family="'DejaVu Sans Mono', monospace" font-size="11.5" font-weight="700">1.61×</text>
+  <text x="50" y="1223" fill="#f0f6fc" font-family="'DejaVu Sans', sans-serif" font-size="13" font-weight="700">Preact + Signals</text>
+  <text x="50" y="1240" fill="#8b949e" font-family="'DejaVu Sans Mono', monospace" font-size="10">Preact 10 + @preact/signals (No RE)</text>
+  <rect x="290" y="1211" width="550" height="22" rx="5" fill="#0d1117" stroke="#30363d" stroke-width="1" />
+  <rect x="290" y="1211" width="364.9" height="22" rx="5" fill="#a855f7" />
+  <text x="854" y="1226" fill="#f0f6fc" font-family="'DejaVu Sans Mono', monospace" font-size="12.5" font-weight="700">9.52 MB</text>
+  <text x="1030" y="1226" text-anchor="end" fill="#252626" font-family="'DejaVu Sans Mono', monospace" font-size="11.5" font-weight="700">1.24×</text>
+  <text x="50" y="1277" fill="#f0f6fc" font-family="'DejaVu Sans', sans-serif" font-size="13" font-weight="700">Effector + React 19</text>
+  <text x="50" y="1294" fill="#8b949e" font-family="'DejaVu Sans Mono', monospace" font-size="10">Effector 23 static graph + React 19 (No RE)</text>
+  <rect x="290" y="1265" width="550" height="22" rx="5" fill="#0d1117" stroke="#30363d" stroke-width="1" />
+  <rect x="290" y="1265" width="491.1" height="22" rx="5" fill="#fb7185" />
+  <text x="854" y="1280" fill="#f0f6fc" font-family="'DejaVu Sans Mono', monospace" font-size="12.5" font-weight="700">12.81 MB</text>
+  <text x="1030" y="1280" text-anchor="end" fill="#252626" font-family="'DejaVu Sans Mono', monospace" font-size="11.5" font-weight="700">1.67×</text>
+  <text x="32" y="1366" fill="#6e7681" font-family="'DejaVu Sans Mono', monospace" font-size="11">Generated: 2026-12-08T07:20:39.124Z | Intel(R) Core(TM) i7-8550U CPU @ 1.80GHz | Node.js v22.20.0</text>
 </svg>

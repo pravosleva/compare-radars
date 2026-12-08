@@ -22,11 +22,12 @@ const escapeXml = (str) =>
     .replace(/'/g, '&apos;')
 
 const BRAND_COLORS = {
-  're-dom': '#f97316',  // Reactive Engine — оранжевый
-  vue: '#42b883',       // Vue 3.5 — фирменный зелёный
-  angular: '#f43f5e',   // Angular 20+ — фирменный красный
-  react: '#61dafb',     // React 19 — фирменный голубой
-  preact: '#a855f7',    // Preact — фирменный фиолетовый
+  're-dom': '#f97316',   // Reactive Engine — оранжевый
+  vue: '#42b883',        // Vue 3.5 — фирменный зелёный
+  angular: '#f43f5e',    // Angular 20+ — фирменный красный
+  react: '#61dafb',      // React 19 — фирменный голубой
+  preact: '#a855f7',     // Preact — фирменный фиолетовый
+  effector: '#fb7185',   // Effector — кораллово-розовый (чтобы чётко отличался от оранжевого RE)
 }
 
 export function renderComparisonSvg(items, runMeta) {

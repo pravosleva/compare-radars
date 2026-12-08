@@ -1,6 +1,6 @@
 {
   "meta": {
-    "timestamp": "2026-12-08T01:09:03.070Z",
+    "timestamp": "2026-12-08T07:20:39.124Z",
     "node": "v22.20.0",
     "cpu": "Intel(R) Core(TM) i7-8550U CPU @ 1.80GHz"
   },
@@ -10,65 +10,72 @@
       "Engine": "Zero-VDOM JSX (/dom)",
       "stack": "@pravosleva/reactive-engine/dom + Leaflet",
       "url": "https://pravosleva.ru/docs/_exp/reactive-engine/reactive-adsb-radar/",
-      "color": "#10b981",
       "Bundle Gzip (kB)": 56.52,
-      "Boot + 1500 Rows (ms)": 1016.4,
-      "30 UI Cycles (ms)": 14212.4,
-      "V8 Script (ms)": 3285.3,
-      "Layout (ms)": 2115.9,
-      "JS Heap (MB)": 7.54
+      "Boot + 1500 Rows (ms)": 1133.4,
+      "30 UI Cycles (ms)": 14230.5,
+      "V8 Script (ms)": 3344.2,
+      "Layout (ms)": 2096,
+      "JS Heap (MB)": 7.69
     },
     {
       "id": "vue",
       "Engine": "Vue 3.5+ (Composition)",
       "stack": "Vue 3.5 ref/computed/watchEffect (No RE)",
       "url": "https://pravosleva.ru/docs/_exp/reactive-engine/reactive-adsb-radar-vue/",
-      "color": "#38bdf8",
       "Bundle Gzip (kB)": 73.83,
-      "Boot + 1500 Rows (ms)": 1099.5,
-      "30 UI Cycles (ms)": 13830.6,
-      "V8 Script (ms)": 1388.9,
-      "Layout (ms)": 2168.5,
-      "JS Heap (MB)": 8.12
+      "Boot + 1500 Rows (ms)": 1138.9,
+      "30 UI Cycles (ms)": 13100.1,
+      "V8 Script (ms)": 1382.6,
+      "Layout (ms)": 2082.4,
+      "JS Heap (MB)": 8.1
     },
     {
       "id": "angular",
       "Engine": "Angular 20+ Zoneless",
       "stack": "Angular 20 native signals/effect (No RE)",
       "url": "https://pravosleva.ru/docs/_exp/reactive-engine/reactive-adsb-radar-angular/",
-      "color": "#a371f7",
       "Bundle Gzip (kB)": 88.24,
-      "Boot + 1500 Rows (ms)": 1192.7,
-      "30 UI Cycles (ms)": 14508.6,
-      "V8 Script (ms)": 2008.9,
-      "Layout (ms)": 1420.5,
-      "JS Heap (MB)": 7.94
+      "Boot + 1500 Rows (ms)": 1551.6,
+      "30 UI Cycles (ms)": 14707.3,
+      "V8 Script (ms)": 2013.6,
+      "Layout (ms)": 1502.9,
+      "JS Heap (MB)": 7.96
     },
     {
       "id": "react",
       "Engine": "React 19 (Native State)",
       "stack": "React 19 + useState/useMemo (No RE)",
       "url": "https://pravosleva.ru/docs/_exp/reactive-engine/reactive-adsb-radar-react/",
-      "color": "#f59e0b",
       "Bundle Gzip (kB)": 116.58,
-      "Boot + 1500 Rows (ms)": 1309.8,
-      "30 UI Cycles (ms)": 14128.4,
-      "V8 Script (ms)": 3203.9,
-      "Layout (ms)": 2290.9,
-      "JS Heap (MB)": 12.32
+      "Boot + 1500 Rows (ms)": 1324.7,
+      "30 UI Cycles (ms)": 13730,
+      "V8 Script (ms)": 3114.8,
+      "Layout (ms)": 2281.7,
+      "JS Heap (MB)": 12.38
     },
     {
       "id": "preact",
       "Engine": "Preact + Signals",
       "stack": "Preact 10 + @preact/signals (No RE)",
       "url": "https://pravosleva.ru/docs/_exp/reactive-engine/reactive-adsb-radar-preact/",
-      "color": "#ec4899",
       "Bundle Gzip (kB)": 57.37,
-      "Boot + 1500 Rows (ms)": 1085.7,
-      "30 UI Cycles (ms)": 14485.6,
-      "V8 Script (ms)": 1361.3,
-      "Layout (ms)": 2324.6,
-      "JS Heap (MB)": 9.53
+      "Boot + 1500 Rows (ms)": 1240.3,
+      "30 UI Cycles (ms)": 14036.3,
+      "V8 Script (ms)": 1411.4,
+      "Layout (ms)": 2282,
+      "JS Heap (MB)": 9.52
+    },
+    {
+      "id": "effector",
+      "Engine": "Effector + React 19",
+      "stack": "Effector 23 static graph + React 19 (No RE)",
+      "url": "https://pravosleva.ru/docs/_exp/reactive-engine/reactive-adsb-radar-effector/",
+      "Bundle Gzip (kB)": 127.52,
+      "Boot + 1500 Rows (ms)": 1727.7,
+      "30 UI Cycles (ms)": 13879.9,
+      "V8 Script (ms)": 2864.7,
+      "Layout (ms)": 2297.1,
+      "JS Heap (MB)": 12.81
     }
   ]
 }
